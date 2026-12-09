@@ -7,6 +7,7 @@ My LeetCode problem solutions
 ## String
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/PurvaGattani/LeetCode-Solutions/tree/master/0013-roman-to-integer) |
 | [0020-valid-parentheses](https://github.com/PurvaGattani/LeetCode-Solutions/tree/master/0020-valid-parentheses) |
 ## Stack
 |  |
@@ -40,4 +41,12 @@ My LeetCode problem solutions
 |  |
 | ------- |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/PurvaGattani/LeetCode-Solutions/tree/master/1838-frequency-of-the-most-frequent-element) |
+## Hash Table
+|  |
+| ------- |
+| [0013-roman-to-integer](https://github.com/PurvaGattani/LeetCode-Solutions/tree/master/0013-roman-to-integer) |
+## Math
+|  |
+| ------- |
+| [0013-roman-to-integer](https://github.com/PurvaGattani/LeetCode-Solutions/tree/master/0013-roman-to-integer) |
 <!---LeetCode Topics End-->
