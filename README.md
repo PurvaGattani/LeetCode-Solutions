@@ -20,6 +20,7 @@ My LeetCode problem solutions
 ## Array
 |  |
 | ------- |
+| [0088-merge-sorted-array](https://github.com/PurvaGattani/LeetCode-Solutions/tree/master/0088-merge-sorted-array) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/PurvaGattani/LeetCode-Solutions/tree/master/1838-frequency-of-the-most-frequent-element) |
 ## Binary Search
 |  |
@@ -36,6 +37,7 @@ My LeetCode problem solutions
 ## Sorting
 |  |
 | ------- |
+| [0088-merge-sorted-array](https://github.com/PurvaGattani/LeetCode-Solutions/tree/master/0088-merge-sorted-array) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/PurvaGattani/LeetCode-Solutions/tree/master/1838-frequency-of-the-most-frequent-element) |
 ## Prefix Sum
 |  |
@@ -49,4 +51,8 @@ My LeetCode problem solutions
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/PurvaGattani/LeetCode-Solutions/tree/master/0013-roman-to-integer) |
+## Two Pointers
+|  |
+| ------- |
+| [0088-merge-sorted-array](https://github.com/PurvaGattani/LeetCode-Solutions/tree/master/0088-merge-sorted-array) |
 <!---LeetCode Topics End-->
