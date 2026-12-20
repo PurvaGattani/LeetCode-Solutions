@@ -22,6 +22,7 @@ My LeetCode problem solutions
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/PurvaGattani/LeetCode-Solutions/tree/master/0014-longest-common-prefix) |
+| [0027-remove-element](https://github.com/PurvaGattani/LeetCode-Solutions/tree/master/0027-remove-element) |
 | [0088-merge-sorted-array](https://github.com/PurvaGattani/LeetCode-Solutions/tree/master/0088-merge-sorted-array) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/PurvaGattani/LeetCode-Solutions/tree/master/1838-frequency-of-the-most-frequent-element) |
 ## Binary Search
@@ -56,6 +57,7 @@ My LeetCode problem solutions
 ## Two Pointers
 |  |
 | ------- |
+| [0027-remove-element](https://github.com/PurvaGattani/LeetCode-Solutions/tree/master/0027-remove-element) |
 | [0088-merge-sorted-array](https://github.com/PurvaGattani/LeetCode-Solutions/tree/master/0088-merge-sorted-array) |
 ## Trie
 |  |
