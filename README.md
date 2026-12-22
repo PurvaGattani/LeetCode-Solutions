@@ -11,6 +11,7 @@ My LeetCode problem solutions
 | [0014-longest-common-prefix](https://github.com/PurvaGattani/LeetCode-Solutions/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/PurvaGattani/LeetCode-Solutions/tree/master/0020-valid-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/PurvaGattani/LeetCode-Solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [1796-second-largest-digit-in-a-string](https://github.com/PurvaGattani/LeetCode-Solutions/tree/master/1796-second-largest-digit-in-a-string) |
 ## Stack
 |  |
 | ------- |
@@ -51,6 +52,7 @@ My LeetCode problem solutions
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/PurvaGattani/LeetCode-Solutions/tree/master/0013-roman-to-integer) |
+| [1796-second-largest-digit-in-a-string](https://github.com/PurvaGattani/LeetCode-Solutions/tree/master/1796-second-largest-digit-in-a-string) |
 ## Math
 |  |
 | ------- |
