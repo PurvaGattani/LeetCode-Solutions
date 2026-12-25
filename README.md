@@ -28,12 +28,14 @@ My LeetCode problem solutions
 | [0027-remove-element](https://github.com/PurvaGattani/LeetCode-Solutions/tree/master/0027-remove-element) |
 | [0088-merge-sorted-array](https://github.com/PurvaGattani/LeetCode-Solutions/tree/master/0088-merge-sorted-array) |
 | [0189-rotate-array](https://github.com/PurvaGattani/LeetCode-Solutions/tree/master/0189-rotate-array) |
+| [0268-missing-number](https://github.com/PurvaGattani/LeetCode-Solutions/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/PurvaGattani/LeetCode-Solutions/tree/master/0283-move-zeroes) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/PurvaGattani/LeetCode-Solutions/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/PurvaGattani/LeetCode-Solutions/tree/master/1838-frequency-of-the-most-frequent-element) |
 ## Binary Search
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/PurvaGattani/LeetCode-Solutions/tree/master/0268-missing-number) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/PurvaGattani/LeetCode-Solutions/tree/master/1838-frequency-of-the-most-frequent-element) |
 ## Greedy
 |  |
@@ -47,6 +49,7 @@ My LeetCode problem solutions
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/PurvaGattani/LeetCode-Solutions/tree/master/0088-merge-sorted-array) |
+| [0268-missing-number](https://github.com/PurvaGattani/LeetCode-Solutions/tree/master/0268-missing-number) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/PurvaGattani/LeetCode-Solutions/tree/master/1838-frequency-of-the-most-frequent-element) |
 ## Prefix Sum
 |  |
@@ -56,12 +59,14 @@ My LeetCode problem solutions
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/PurvaGattani/LeetCode-Solutions/tree/master/0013-roman-to-integer) |
+| [0268-missing-number](https://github.com/PurvaGattani/LeetCode-Solutions/tree/master/0268-missing-number) |
 | [1796-second-largest-digit-in-a-string](https://github.com/PurvaGattani/LeetCode-Solutions/tree/master/1796-second-largest-digit-in-a-string) |
 ## Math
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/PurvaGattani/LeetCode-Solutions/tree/master/0013-roman-to-integer) |
 | [0189-rotate-array](https://github.com/PurvaGattani/LeetCode-Solutions/tree/master/0189-rotate-array) |
+| [0268-missing-number](https://github.com/PurvaGattani/LeetCode-Solutions/tree/master/0268-missing-number) |
 ## Two Pointers
 |  |
 | ------- |
@@ -91,4 +96,8 @@ My LeetCode problem solutions
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/PurvaGattani/LeetCode-Solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/PurvaGattani/LeetCode-Solutions/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
