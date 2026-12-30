@@ -27,6 +27,7 @@ My LeetCode problem solutions
 | [0014-longest-common-prefix](https://github.com/PurvaGattani/LeetCode-Solutions/tree/master/0014-longest-common-prefix) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/PurvaGattani/LeetCode-Solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/PurvaGattani/LeetCode-Solutions/tree/master/0027-remove-element) |
+| [0066-plus-one](https://github.com/PurvaGattani/LeetCode-Solutions/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/PurvaGattani/LeetCode-Solutions/tree/master/0088-merge-sorted-array) |
 | [0136-single-number](https://github.com/PurvaGattani/LeetCode-Solutions/tree/master/0136-single-number) |
 | [0189-rotate-array](https://github.com/PurvaGattani/LeetCode-Solutions/tree/master/0189-rotate-array) |
@@ -68,6 +69,7 @@ My LeetCode problem solutions
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/PurvaGattani/LeetCode-Solutions/tree/master/0013-roman-to-integer) |
+| [0066-plus-one](https://github.com/PurvaGattani/LeetCode-Solutions/tree/master/0066-plus-one) |
 | [0189-rotate-array](https://github.com/PurvaGattani/LeetCode-Solutions/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/PurvaGattani/LeetCode-Solutions/tree/master/0268-missing-number) |
 ## Two Pointers
